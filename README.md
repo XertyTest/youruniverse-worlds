@@ -1,2 +1,5 @@
 # youruniverse-worlds
-Mes univers de fiction créés avec YourUniverse
+
+Ce dépôt héberge mes univers de fiction pour **YourUniverse**.
+
+Chaque univers se trouve dans `worlds/<nom-du-monde>/`.
